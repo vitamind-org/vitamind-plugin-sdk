@@ -5,6 +5,12 @@
     "license": "MIT",
     "authors": [
         {
+            "name": "Wuri Nugrahadi",
+            "email": "wuri.nugrahadi@gmail.com",
+            "homepage": "https://nugrahadi.com",
+            "role": "Developer"
+        },
+        {
             "name": "DeepMind Advanced Agentic Coding",
             "email": "support@google.com"
         }
@@ -16,6 +22,11 @@
     "autoload": {
         "psr-4": {
             "VitaminD\\PluginSdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "VitaminD\\PluginSdk\\Tests\\": "tests/"
         }
     }
 }
